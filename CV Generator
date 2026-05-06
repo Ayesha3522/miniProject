@@ -1,0 +1,1 @@
+The Automation of CV Generator is a full-stack web application developed using the MEAN stack (MongoDB, Express.js, Angular, Node.js). The system allows users to create professional CVs by entering their details through a user-friendly interface. The application automatically formats and generates a structured CV that can be previewed and downloaded.
